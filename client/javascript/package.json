@@ -15,6 +15,6 @@
     "@syncfusion/ej2-tailwind3-theme": "35.1.37"
   },
   "devDependencies": {
-    "vite": "^7.1.9"
+    "vite": "^7.3.8"
   }
 }
